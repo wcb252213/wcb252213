@@ -22,15 +22,10 @@ CCTV4美洲,http://110.42.52.180:6688/livecast/zb.php?token=ZY-fd46g262XBMAbmLte
 
 CGTN外语记录,http://110.42.52.180:6688/livecast/zb.php?token=ZY-3ba2j36I04%2B%2Ba3bbvoEZbXv8vViyqnVKfmIu1uipGuWthhMRFZabo6PDKog9Ye4N0YXPTCCn5vYo&zy.m3u8
 CGTN外语记录,https://0472.org/hls/cgtnd.m3u8
-CGTN阿拉伯语,http://110.42.52.180:6688/livecast/zb.php?token=ZY-d6b4xtca0eM/6x5ukrP11WZxne9bFUTyUnyVGzGAykMyzSFEEipEHBtbteIK9qn95jAlJTDvfjKy&zy.m3u8
 CGTN阿拉伯语,https://0472.org/hls/cgtna.m3u8
-CGTN西班牙语,http://110.42.52.180:6688/livecast/zb.php?token=ZY-fd12DJCHFYByLQVq189rLhPNzPSvqfzyHxchmvgrua2Zf8vHyejN/KyC/xaV8xSzaJCVoOfKdidw&zy.m3u8
 CGTN西班牙语,https://0472.org/hls/cgtnx.m3u8
-CGTN法语,http://110.42.52.180:6688/livecast/zb.php?token=ZY-a63fA5IzzkDs2ZVh9%2BlPK1rERtitM3EzS44KVhSZf%2BQTMN27gzgJU2LaJKpoafXwkIQ0eEKuAw&zy.m3u8
 CGTN法语,https://0472.org/hls/cgtnf.m3u8
-CGTN俄语,http://110.42.52.180:6688/livecast/zb.php?token=ZY-03ceEOnPNtKQQii1s2Z2L/CtIuKh8ksXd47MUKRSm2ov9P7mW89DSIWkZ6HvH1zOIi12bmsl8w&zy.m3u8
 CGTN俄语,https://0472.org/hls/cgtne.m3u8
-CGTN,http://110.42.52.180:6688/livecast/zb.php?token=ZY-d2b5izhwycvWN1%2Bm8kBs8QoQZJwiGQDEqu97QSsYcRn6uPNFYWvOfLICX%2BSIyZGoDmvLj8c&zy.m3u8
 CGTN,https://0472.org/hls/cgtn.m3u8
 CGTN,http://english-livetx.cgtn.com/hls/yypdyyctzb_hd.m3u8
 CCTV4K,http://110.42.52.180:6688/livecast/zb.php?token=ZY-d813gd%2Bzwm3oqk6odTHEoRQEjeR%2BEPbJ4FaH9iWD1UiLTBs6/zWwrMMvJFhqXHn/YqNqDBfBtA&zy.m3u8
